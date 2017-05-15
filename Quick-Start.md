@@ -14,7 +14,7 @@ Strack API通过用户验证信息管理API访问权限。在API使用中，你�
 
 通过以下代码初始化`Strack`对象。
 ```python
-from strack_api import Strack 
+from strack import Strack 
 
 st = Strack(base_url="http://strack.cineuse.com",
             login="strack_test",
